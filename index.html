@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konverter Mata Uang - Darren</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="flying-money-container"></div>
+
+  <header>
+    <h1>💵 Konverter Mata Uang</h1>
+    <nav>
+      <ul>
+        <li><a href="#" data-section="convert">Konversi</a></li>
+        <li><a href="#" data-section="about">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- KONVERSI -->
+    <section id="convert" class="active">
+      <h2>Konversi Rupiah ke Mata Uang Asing</h2>
+      <form id="currencyForm">
+        <label for="rupiah">Masukkan jumlah (Rp):</label>
+        <input type="number" id="rupiah" placeholder="Contoh: 100000" min="0" />
+
+        <label for="target">Pilih mata uang tujuan:</label>
+        <select id="target">
+          <option value="USD">Dolar AS (USD)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="JPY">Yen Jepang (JPY)</option>
+          <option value="GBP">Poundsterling (GBP)</option>
+          <option value="AUD">Dolar Australia (AUD)</option>
+          <option value="SGD">Dolar Singapura (SGD)</option>
+        </select>
+
+        <button type="button" id="convertBtn">💰 Konversi Sekarang</button>
+      </form>
+
+      <div id="results">
+        <div class="result-box">
+          <h3 id="target-name">💲 Dolar AS (USD)</h3>
+          <p id="converted">-</p>
+        </div>
+      </div>
+
+      <small id="last-update">Menggunakan kurs tetap (offline mode)</small>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="about">
+      <h2>Tentang Website Ini</h2>
+      <p>
+        Website ini dibuat oleh <strong>Darren</strong> untuk membantu pengguna menghitung konversi Rupiah ke mata uang asing secara cepat, bahkan tanpa koneksi internet.
+      </p>
+      <p>
+        Kurs tetap digunakan agar dapat berjalan offline, dengan efek animasi angka naik dan latar uang dolar terbang yang membuat pengalaman jadi lebih menarik 💸.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Konverter Mata Uang | Dibuat oleh Darren</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

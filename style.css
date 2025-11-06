@@ -1,0 +1,142 @@
+:root {
+  --hitam: #0d0d0d;
+  --abu: #1a1a1a;
+  --hijau: #2ecc71;
+  --putih: #f2f2f2;
+}
+
+body {
+  background-color: var(--hitam);
+  color: var(--putih);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+header {
+  background-color: var(--hijau);
+  color: var(--hitam);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+nav a {
+  color: var(--hitam);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main section {
+  display: none;
+  background-color: rgba(26, 26, 26, 0.9);
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 255, 100, 0.3);
+  position: relative;
+  z-index: 5;
+}
+
+main section.active {
+  display: block;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #262626;
+  color: var(--putih);
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background-color: var(--hijau);
+  color: var(--hitam);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #27ae60;
+}
+
+.result-box {
+  background-color: var(--abu);
+  border-left: 5px solid var(--hijau);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 0 15px rgba(46, 204, 113, 0.4);
+}
+
+.result-box p {
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+
+/* ANIMASI UANG TERBANG */
+.flying-money-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.money {
+  position: absolute;
+  width: 60px;
+  opacity: 0.15;
+  animation: fly 10s linear infinite;
+}
+
+@keyframes fly {
+  0% {
+    transform: translateY(110vh) rotate(0deg);
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+  100% {
+    transform: translateY(-10vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  background-color: var(--hijau);
+  color: var(--hitam);
+  text-align: center;
+  padding: 1rem;
+  font-weight: bold;
+  position: relative;
+  z-index: 5;
+}
